@@ -1,0 +1,26 @@
+{
+  "name": "J.A.R.V.I.S. · Asistente Neural",
+  "short_name": "JARVIS",
+  "description": "Asistente de voz configurable con memoria persistente, 19 habilidades y telemetría en vivo.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#04070f",
+  "theme_color": "#04070f",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["productivity", "utilities", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-512.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Consola de voz", "url": "/" },
+    { "name": "Habilidades", "url": "/skills" },
+    { "name": "Memoria", "url": "/memory" },
+    { "name": "Ajustes", "url": "/settings" }
+  ]
+}

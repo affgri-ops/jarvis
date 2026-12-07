@@ -1,0 +1,17 @@
+{
+	"appId": "com.jarvis.assistant",
+	"appName": "J.A.R.V.I.S.",
+	"webDir": "out",
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#04070f"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 900,
+			"backgroundColor": "#04070f",
+			"showSpinner": false,
+			"androidScaleType": "CENTER_CROP"
+		}
+	}
+}

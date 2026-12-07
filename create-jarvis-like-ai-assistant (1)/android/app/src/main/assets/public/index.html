@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>J.A.R.V.I.S.</title>
+    <style>
+      :root { color-scheme: dark; }
+      body { margin: 0; min-height: 100dvh; display: grid; place-items: center; background: #04070f; color: #e6edf7;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; }
+      .ring { width: 132px; height: 132px; border-radius: 999px; border: 1px solid rgba(34,211,238,.45);
+        display: grid; place-items: center; margin: 0 auto 22px; box-shadow: 0 0 60px rgba(34,211,238,.25) inset; }
+      .core { width: 54px; height: 54px; border-radius: 999px; background: radial-gradient(circle at 50% 40%, #67e8f9, #0891b2 70%); }
+      h1 { font-size: 15px; letter-spacing: .32em; text-transform: uppercase; color: #22d3ee; text-align: center; margin: 0 0 10px; }
+      p { text-align: center; color: #8ea0b8; font-size: 13px; line-height: 1.6; max-width: 34ch; margin: 0 auto; }
+      code { color: #f5b642; font-family: ui-monospace, monospace; font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <div>
+      <div class="ring"><div class="core"></div></div>
+      <h1>J.A.R.V.I.S.</h1>
+      <p>
+        Envoltorio nativo sin backend configurado.<br />
+        Compila de nuevo con <code>CAP_SERVER_URL=https://tu-dominio.com</code> para cargar el asistente completo.
+      </p>
+    </div>
+  </body>
+</html>
